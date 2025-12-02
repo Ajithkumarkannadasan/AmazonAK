@@ -1,0 +1,1 @@
+{"uuid":"04c8f764-0f35-46b3-bf8a-2018c47908c4","name":"Amazon","children":["c95c2e8d-afb1-4a12-b602-72001f340e8a"],"befores":[{"name":"openApp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1764641924211,"stop":1764641927934}],"afters":[],"start":1764641924195,"stop":1764642008592}

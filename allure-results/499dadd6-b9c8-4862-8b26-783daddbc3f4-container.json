@@ -1,0 +1,1 @@
+{"uuid":"499dadd6-b9c8-4862-8b26-783daddbc3f4","name":"Amazon","children":["019c7d62-c258-4405-bd1d-e90b8ce99ac5"],"befores":[{"name":"openBrowser","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1764602669478,"stop":1764602739602}],"afters":[],"start":1764602669456,"stop":1764602755085}
